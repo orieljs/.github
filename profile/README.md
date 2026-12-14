@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://orieljs.vercel.app">Website</a> ·
+  <a href="https://orieljs.vercel.app/docs">Documentation</a> ·
   <a href="https://www.npmjs.com/package/@orieljs/framework">npm</a>
 </p>
 
@@ -45,5 +46,5 @@ export class PostController extends Controller {
 
 ### Status
 
-Oriel is in early alpha. The core is done and the components are being built now; the first alpha is on npm as
-`@orieljs/framework`. Follow along on the [website](https://orieljs.vercel.app).
+Oriel is in beta. Create an app with `npm create @orieljs@latest blog`, and follow the releases in the
+[news](https://orieljs.vercel.app/news).
